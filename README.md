@@ -9,9 +9,6 @@ Cartify is a full-stack e-commerce web application built using **React (Frontend
 🌐 Live Demo: https://cartify-cart.vercel.app  
    (Note: Initial load may take a few seconds)
  
-💻 GitHub: https://github.com/azeezazeez/Cartify-Web-Application
-
----
 
 ## 💡 Key Highlights
 
@@ -107,6 +104,6 @@ User → Login → JWT Token → Secured API Requests
 | POST   | /api/orders          | Create order            |
 
 ---
-## 👨‍💻 Author **Azeez** 
+## 👨‍💻 Author **Raheem** 
 📌 Open to opportunities in **Java Full Stack Development** --- 
 ## ⭐ Support If you like this project, give it a ⭐ on GitHub!
